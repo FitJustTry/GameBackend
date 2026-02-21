@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://shortline.proxy.rlwy.net:16300/railway
+    username: postgres
+    password: umOkzuMZLFsmEEaPTmRlmfNETOtFOsvn
+    driver-class-name: org.postgresql.Driver
